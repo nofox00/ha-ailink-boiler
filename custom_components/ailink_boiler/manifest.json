@@ -1,0 +1,13 @@
+{
+  "domain": "ailink_boiler",
+  "name": "AI-LiNK Boiler",
+  "codeowners": [
+    "@nofox00"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/nofox00/ha-ailink-boiler",
+  "issue_tracker": "https://github.com/deyangchu/ha-ailink-boiler/issues",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}
